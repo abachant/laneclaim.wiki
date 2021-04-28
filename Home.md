@@ -13,3 +13,7 @@ Laneclaim is a progressive web app for reporting and tracking bike lane obstruct
 * Git
 * Docker
 * Jest
+
+# Diagrams
+# Database Schema
+[laneclaim database drawio](https://drive.google.com/file/d/1OhtVi3I5zlcff4kQQcn4zYRfSa9e6LiV/view?usp=sharing)
